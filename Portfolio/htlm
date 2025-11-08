@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Krishna Kamdar — Software Engineer</title>
+  <meta name="description" content="Portfolio of Krishna Kamdar, a Software Engineer specializing in full-stack development, Generative AI, and NLP.">
+  <meta property="og:title" content="Krishna Kamdar — Software Engineer">
+  <meta property="og:description" content="MERN Stack Developer | Generative AI & NLP Enthusiast | Software Engineer">
+  <meta property="og:type" content="website">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="favicon.ico" />
+</head>
+<body class="dark">
+
+  <!-- NAVIGATION -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <div class="brand">
+        <div class="logo">Σ</div>
+      </div>
+      <ul class="nav-links" id="navlinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#work-experience" class="nav-link">Experience</a></li>
+        <li><a href="#tech-stack" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#certifications" class="nav-link">Certificates</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button id="menubtn" class="btn burger" aria-label="menu">☰</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header id="home" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-left">
+        <div class="avatar-wrapper">
+          <img src="Screenshot 2025-11-08 211829.png" alt="Krishna Kamdar Avatar" class="avatar-img" />
+          <p class="greeting">Hello! I am <span class="accent-text">Krishna Kamdar</span></p>
+        </div>
+        <h1 class="title">Turning ideas<br> into <span class="animated-text">impactful code...</span></h1>
+        <p class="subtitle">I'm a Software Engineer.<span>|</span></p>
+        <p class="current-role">Currently, I'm a <strong>Front-End Software Engineer</strong> at <a href="https://forage.com/" target="_blank" class="company-link">@Forage</a> and a <strong>Gen AI Intern</strong> at <a href="https://1m1b.org/" target="_blank" class="company-link">@1M1B (AI Initiative)</a>.</p>
+        <p class="intro-paragraph">
+          I’m a B.Tech Computer Science student at Sage University Indore (2022–2026), passionate about full-stack development, generative AI, and natural language processing. I specialize in creating efficient, user-focused products powered by cutting-edge technologies.
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <!-- WORK EXPERIENCE -->
+  <section id="work-experience" class="section work-experience">
+    <div class="container">
+      <h2 class="section-title">Work Experience</h2>
+      <div class="projects-grid">
+
+        <article class="project-card">
+          <div class="project-icon">💻</div>
+          <h3>Front-End Software Engineer — Forage</h3>
+          <p>Enhanced the Forage community by 50% through strategic outreach and collaboration. Focused on UI development and user experience optimization.</p>
+          <a href="https://forage-uploads-prod.s3.amazonaws.com/completion-certificates/skoQmxqhtgWmKv2pm/km4rw7dihDr3etqom_skoQmxqhtgWmKv2pm_qFMs6h2m9zkDXtxKG_1738318139064_completion_certificate.pdf" target="_blank" class="learn-more">Certificate</a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-icon">🤖</div>
+          <h3>Gen AI Intern — 1M1B (AI Initiative)</h3>
+          <p>Developed a full-stack patient tracking system using React, Node.js, MongoDB, and Hugging Face LLMs. Integrated NLP-powered insights improving efficiency by 15%.</p>
+          <a href="https://1m1b.org/" target="_blank" class="learn-more">Learn more</a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- TECH STACK -->
+  <section id="tech-stack" class="section tech-stack">
+    <div class="container text-center">
+      <p class="looking-for">I'm currently exploring opportunities to work with a <span class="accent-text">cross-functional team</span><br>that values innovation and AI-driven design.</p>
+
+      <div class="tech-icons">
+        <img src="Screenshot 2025-11-08 213647.png" alt="React icon">
+        <img src="Screenshot 2025-11-08 213822.png" alt="Node.js icon">
+        <img src="Screenshot 2025-11-08 213922.png" alt="MongoDB icon">
+        <img src="Screenshot 2025-11-08 214055.png" alt="JavaScript icon">
+        <img src="Screenshot 2025-11-08 214142.png" alt="Python icon">
+        <img src="Screenshot 2025-11-08 214242.png" alt="Google Cloud icon">
+        <img src="Screenshot 2025-11-08 214339.png" alt="AWS icon">
+      </div>
+
+      <div class="central-graphic">
+        <div class="logo-large">Σ</div>
+        <div class="lines"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section example-projects">
+    <div class="container">
+      <h2 class="section-title text-center">Projects</h2>
+
+      <div class="example-project-card">
+        <div class="project-description">
+          <h3>The Simon Game</h3>
+          <p>A JavaScript-based memory game featuring color and sound sequences that grow progressively complex. Implemented animations and interactive audio feedback.</p>
+          <div class="project-meta">
+            <a href="https://github.com/Krishnakamdar/the-Simon-Game" target="_blank" class="learn-more">View on GitHub</a>
+          </div>
+        </div>
+        <div class="project-image">
+          <img src="Screenshot 2025-11-08 212225.png" alt="Simon Game Project Screenshot">
+        </div>
+      </div>
+
+      <div class="example-project-card reverse">
+        <div class="project-image">
+          <img src="Screenshot 2025-11-08 212528.png" alt="Legal Summarizer Project Screenshot">
+        </div>
+        <div class="project-description">
+          <h3>Legal Document Summarizer</h3>
+          <p>Developed during the Prayatna Hackathon, this tool summarizes legal documents using Mistral AI, Gemini, and MERN Stack — reducing review time by 50% and supporting a built-in QnA chatbot.</p>
+          <div class="project-meta">
+            <span>✨</span><span>⚡</span><span>🔥</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section id="certifications" class="section certifications">
+    <div class="container">
+      <h2 class="section-title text-center">Certifications</h2>
+      <div class="certificates-grid">
+
+        <article class="certificate-card">
+          <img src="WhatsApp Image 2025-11-08 at 20.49.37_30cfb675.jpg" alt="Full Stack Development Certificate - Coding Blocks">
+          <h3>Full Stack Development</h3>
+          <p>Completed Summer Training by Coding Blocks in collaboration with Sage University Indore.</p>
+        </article>
+
+        <article class="certificate-card">
+          <img src="WhatsApp Image 2025-11-08 at 20.49.39_a21182cf.jpg" alt="MS Excel Beginners to Advance - Sage University">
+          <h3>MS Excel Beginners to Advance</h3>
+          <p>5-day workshop organized by Sage University and Sunstone, focusing on Excel data analysis and automation.</p>
+        </article>
+
+        <article class="certificate-card">
+          <img src="WhatsApp Image 2025-11-08 at 20.49.39_cbb44036.jpg" alt="Learn to Code in Python 3 - Udemy">
+          <h3>Learn to Code in Python 3</h3>
+          <p>Completed Udemy certification: Programming from beginner to advanced using Python 3.</p>
+        </article>
+
+        <article class="certificate-card">
+          <img src="WhatsApp Image 2025-11-08 at 20.49.40_cf94447b.jpg" alt="Clash 2.0 Certificate - Indoricoders">
+          <h3>Clash 2.0 - Indoricoders</h3>
+          <p>Certificate of Excellence for participation in the coding challenge organized by Indoricoders and IPS Academy.</p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <footer id="contact" class="footer contact-footer">
+    <div class="container text-center">
+      <h2 class="section-title">Contact</h2>
+      <p class="contact-message">I’m always open to collaborations, internships, or new challenges in AI, full-stack development, and NLP-driven applications.</p>
+      <p class="email-address"><a href="mailto:kr80934@gmail.com">kr80934@gmail.com</a></p>
+      <p>📞 +91 97521 14577</p>
+      <div class="social-links">
+        <a href="https://www.linkedin.com/in/krishna-kamdar-310a38256/" target="_blank" aria-label="LinkedIn">🔗</a>
+        <a href="https://github.com/Krishnakamdar" target="_blank" aria-label="GitHub">⭐</a>
+      </div>
+      <p class="copyright">© 2025 Krishna Kamdar</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
